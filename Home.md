@@ -9,11 +9,11 @@ Benefits for libraries:
 * high reliability
 * high level of customization
 
-### Software section
+### Software part
 _Must be done_
 
-### Hardware section
-* Low cost server based on Raspberry Pi 3
+### Hardware part
+* Low cost server/client computer based on Raspberry Pi 3
 * touch screen monitor
 * barcode reader
 * furniture
@@ -22,10 +22,10 @@ _Czech version_
 # Dokumentační projekt otevřeného samoobslužného kiosku pro knihovny
 
 ### O projektu
-Primárním cílem projektu nabídnout knihovnám protoyp dostupného software a zařízení, které slouží jako základ samooblužného kiosku. Projekt staví na otevřených platformách a kódu, ncméně vzorové řešení využívá také hotové zařízení, která lze zakoupit, jako je dotykový monitor nebo čtečka čárových kódů.
+Primárním cílem projektu je nabídnout knihovnám prototyp dostupného software a zařízení, které slouží jako základ samooblužného kiosku. Projekt staví na otevřených platformách a kódu, nicméně vzorové řešení využívá také hotová zařízení dostupná na trhu, jako je dotykový monitor nebo čtečka čárových kódů.
 Výhody řešení pro knihovny:
 * nízká cena a tedy vysoká dostupnost
-* nízká spotřeba elektrické enekrgie
+* nízká spotřeba elektrické energie
 * minimální potřeby údržby, pokud musí být, má být snadná
 * vysoká spolehlivost
 * vysoká úroveň přizpůsobitelnosti
