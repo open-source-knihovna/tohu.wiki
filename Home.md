@@ -19,7 +19,7 @@ _Must be done_
 * furniture
 
 _Czech version_
-# Dokumentační projekt projektu otevřeného samoobslužného kiosku pro knihovny
+# Dokumentační projekt otevřeného samoobslužného kiosku pro knihovny
 
 ### O projektu
 Primárním cílem projektu nabídnout knihovnám protoyp dostupného software a zařízení, které slouží jako základ samooblužného kiosku. Projekt staví na otevřených platformách a kódu, ncméně vzorové řešení využívá také hotové zařízení, která lze zakoupit, jako je dotykový monitor nebo čtečka čárových kódů.
