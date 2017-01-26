@@ -31,7 +31,7 @@ Výhody řešení pro knihovny:
 * vysoká úroveň přizpůsobitelnosti
 
 ### Sekce software
-_v příparavě_
+_v přípravě_
 
 ### Sekce hardware
 * levný server postavený na Raspberry Pi 3
