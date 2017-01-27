@@ -3,6 +3,7 @@
 ### What Tohu means
 Tohu is word froma maori language and meas:
 * (noun) advice, suggestion, guidance
+* (verb) (-a) to perform a ritual
 * (verb) (-a,-ina,-ngia,-tia) to instruct, advise, save the life of, spare, guide, direct, instruct, appoint.
 
 ### About Tohu project
