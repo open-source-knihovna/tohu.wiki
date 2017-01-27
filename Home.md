@@ -1,6 +1,11 @@
-# Documentation project for open source library self-check
+# Tohu documentation project
 
-### About
+### What Tohu means
+Tohu is word froma maori language and meas:
+* (noun) advice, suggestion, guidance
+* (verb) (-a,-ina,-ngia,-tia) to instruct, advise, save the life of, spare, guide, direct, instruct, appoint.
+
+### About Tohu project
 Main goal of project is build prototype of self-check station for libraries, software and hardware based on open architecture and code. Example solution use market products too like touch screen monitor and barcode reader.
 Benefits for libraries:
 * low cost
