@@ -24,7 +24,9 @@ _Must be done_
 * furniture
 
 _Czech version_
-# Dokumentační projekt otevřeného samoobslužného kiosku pro knihovny
+# Tohu: dokumentační projekt
+### Význam slova Tohu
+
 
 ### O projektu
 Primárním cílem projektu je nabídnout knihovnám prototyp dostupného software a zařízení, které slouží jako základ samooblužného kiosku. Projekt staví na otevřených platformách a kódu, nicméně vzorové řešení využívá také hotová zařízení dostupná na trhu, jako je dotykový monitor nebo čtečka čárových kódů.
