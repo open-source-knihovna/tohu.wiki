@@ -23,6 +23,7 @@ _Must be done_
 * touch screen monitor
 * barcode reader
 * furniture
+* refurbised older kiosks (like 3M)
 
 _Czech version_
 # Tohu: dokumentační projekt
@@ -49,3 +50,4 @@ _v přípravě_
 * dotykový LCD monitor
 * čtečka čárových kódů
 * nábytek
+* repase starších self-chceckových stanic (např. 3M)
