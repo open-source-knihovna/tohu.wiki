@@ -46,8 +46,8 @@ Výhody řešení pro knihovny:
 _v přípravě_
 
 ### Sekce hardware
-* levný server postavený na Raspberry Pi 3
+* levný server postavený na Raspberry Pi 3 (příprava HW, příprava OS)
 * dotykový LCD monitor ([příprava](https://github.com/open-source-knihovna/tohu/wiki/Volba-a-p%C5%99%C3%ADprava-dotykov%C3%A9ho-LCD-monitoru))
-* čtečka čárových kódů
+* čtečka čárových kódů (volba vhodného modelu a nastavení)
 * nábytek
 * repase starších self-chceckových stanic (např. 3M)
