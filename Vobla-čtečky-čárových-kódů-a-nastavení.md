@@ -8,6 +8,7 @@ Ruční čtečky jsou nejdostupnějším řešením. Vyzkoušený model honeywel
 
 ### Stacionární čtečka
 Stacionární čtečky jsou konfortním řešením. Umísťují se na vodorovnou podložku a díky všesměrovému čtení dokáží načíst kód kdykoli je v širokém úhlu před čtečkou. Dokument nebo průkaz stačí pomalu protáhnout před čtečkou a ta kód zachytí. Počítejte však s vyšší cenou kolem 4500 Kč. s DPH.
+
 ![Stacionární čtečka](https://www.koha.cz/images/tohu_wiki/fix_barcode.png)
 
 ##  Nastavení pro správnou funkci s kioskem
