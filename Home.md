@@ -48,6 +48,6 @@ _v přípravě_
 ### Sekce hardware
 * levný server postavený na Raspberry Pi 3 (příprava HW, příprava OS)
 * dotykový LCD monitor ([příprava](https://github.com/open-source-knihovna/tohu/wiki/Volba-a-p%C5%99%C3%ADprava-dotykov%C3%A9ho-LCD-monitoru))
-* čtečka čárových kódů (volba vhodného modelu a nastavení)
+* čtečka čárových kódů ([volba vhodného typu a nastavení](https://github.com/open-source-knihovna/tohu/wiki/Vobla-%C4%8Dte%C4%8Dky-%C4%8D%C3%A1rov%C3%BDch-k%C3%B3d%C5%AF-a-nastaven%C3%AD))
 * nábytek
 * repase starších self-chceckových stanic (např. 3M)
