@@ -4,11 +4,17 @@ Co se týká uchycení, záleží na tom, jak je koncipovaná celá konstrukce s
 
 ## Příklad přípravy monitoru Asus VT 168
 ### Vybalení
+![](https://www.koha.cz/images/tohu_wiki/monitor_package.JPG)
 
 ### Panel s konektory
+![](https://www.koha.cz/images/tohu_wiki/monitor_connectors2.JPG)
+![](https://www.koha.cz/images/tohu_wiki/monitor_connectors.JPG)
 
 ### Odstranění původního držáku
+![](https://www.koha.cz/images/tohu_wiki/holder_2.JPG)
 
 ### Montáž VESA držáku
+![](https://www.koha.cz/images/tohu_wiki/vesa_holes.JPG)
+![](https://www.koha.cz/images/tohu_wiki/vesa_mount.JPG)
 
 ### Propojení s Raspberry
