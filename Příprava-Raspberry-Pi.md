@@ -1,4 +1,11 @@
 ## Montáž Raspberry Pi
+Doporučujeme zakoupit Raspberry v sadě. Dostaneta tak nejen příznivou cenu, ale kompletní seznam kompoment, které budete potřebovat:
+* deska Raspberry Pi
+* napájecí zdroj s micro USB konektorem
+* microSD paměťovou kartu: doporučujeme 8 nebo síše 16 GB, class 10
+* krabičku: můžete vynechat pokud kiosek bude uzavřená a vnitřní uspořádání umožní stabilní uchycení desky
+* pasivní chladič na procesor: opět není povinný, ale vřele jej doporučujeme
+
 Sestavení Raspberry je snadné. Zvládnete to za 3 minuty.
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=S4TF_ypnqWE
