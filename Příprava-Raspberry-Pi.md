@@ -2,7 +2,7 @@
 Doporučujeme zakoupit Raspberry v sadě. Dostaneta tak nejen příznivou cenu, ale kompletní seznam kompoment, které budete potřebovat:
 * deska Raspberry Pi
 * napájecí zdroj s micro USB konektorem, 2,5 A
-* microSD paměťovou kartu: doporučujeme 8 nebo síše 16 GB, class 10
+* microSD paměťovou kartu: doporučujeme 8 nebo spíše 16 GB, class 10
 * krabičku: můžete vynechat pokud kiosek bude uzavřená a vnitřní uspořádání umožní stabilní uchycení desky
 * pasivní chladič na procesor: opět není povinný, ale vřele jej doporučujeme
 
