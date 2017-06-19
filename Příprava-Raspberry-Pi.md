@@ -24,6 +24,41 @@ Více pochopíte z následujícího videa (ENG)
 alt="Příprava paměťové karty a instalace operačního systému Raspian" width="600" height="400" border="10" /></a>
 
 ## Instalace podpůrných aplikací a nastavení
+### Automatický start prohlížeče Chromium
+Upravte soubor
+
+  `sudo nano /home/pi/.config/lxsession/LXDE-pi/autostart`
+
+```
+  @xset s noblank
+  @xset s off
+  @xset –dpms
+  @chromium-browser --incognito --kiosk http://www.URL_vaseho_kiosku.cz nebo IP
+```
+### Automatické vypnutí Raspberry v určený čas
+Na konec souboru
+  `/etc/crontab`
+
+přidejte řádek
+  `30 18 * * * root shutdown -h now`
+
+V případě, že máte v různých dnech jinou otevírací dobu, může pak vypadat zápis takto:
+
+```
+30 18 * * 1-5 root shutdown -h now
+20 11 * * 6 root shutdown -h now
+```
+V pondělí až pátek se vypne kiosek v 18:30, v sobotu v 11:00.
+
+Schéma zápisu události v cronu: MM HH DD OO WW. Nepoužité pozice nahraďte *
+
+| pozice 	|  	hodnota|
+|---	|---	|
+|  	HH|  	hodina: 24h formát|
+|  	DD|  	den v měsíci|
+|  OO	|  	měsíc|
+|  WW|  	den v týdnu: 0=neděle|
+
 
 ## Instalace Tohu
 `Připravujeme`
