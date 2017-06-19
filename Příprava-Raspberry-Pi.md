@@ -1,5 +1,5 @@
 ## Montáž Raspberry Pi
-Doporučujeme zakoupit Raspberry v sadě. Dostaneta tak nejen příznivou cenu, ale kompletní seznam kompoment, které budete potřebovat:
+Doporučujeme zakoupit Raspberry v sadě. Dostanete tak nejen příznivou cenu, ale kompletní seznam kompoment, které budete potřebovat:
 * deska Raspberry Pi
 * napájecí zdroj s micro USB konektorem, 2,5 A
 * microSD paměťovou kartu: doporučujeme 8 nebo spíše 16 GB, class 10
