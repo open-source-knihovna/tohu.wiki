@@ -57,7 +57,7 @@ Schéma zápisu události v cronu: MM HH DD OO WW. Nepoužité pozice nahraďte 
 |  	HH|  	hodina: 24h formát|
 |  	DD|  	den v měsíci|
 |  OO	|  	měsíc|
-|  WW|  	den v týdnu: 0=neděle|
+|  WW|  	den v týdnu: 0=neděle, 1=pondělí|
 
 
 ## Instalace Tohu
