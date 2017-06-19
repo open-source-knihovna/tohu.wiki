@@ -9,7 +9,7 @@ Doporučujeme zakoupit Raspberry v sadě. Dostanete tak nejen příznivou cenu, 
 Na videu je sada, kterou prodává například RPiShop.cz
 ![sada](http://rpishop.cz/1904-thickbox_default/raspberry-pi-3-vyhodna-sada-rpi3-8gb-msd-karta-25a-zdroj-krabicka.jpg)
 
-Sestavení Raspberry je snadné. Zvládnete to za 3 minuty.
+Sestavení Raspberry je snadné. Zvládnete to za 3 minuty. Postup vám bude jasný, pokud shlédnete toto video:
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=S4TF_ypnqWE
 " target="_blank"><img src="http://img.youtube.com/vi/S4TF_ypnqWE/0.jpg" 
