@@ -6,6 +6,7 @@ Ruční čtečky jsou nejdostupnějším řešením. Vyzkoušený model honeywel
 ![Ruční laserová  čtečka](https://www.koha.cz/images/tohu_wiki/barcode_reader.JPG)
 
 Často lze čtečku zakoupit včetně stojanu. To je pro kiosek vhodná kombinace, protože uživatelé nemusí čtečku brát do ruky, jen vhodně vloží načítaný dokument pod paprsek.
+
 ![Ruční čtečka připojená k Raspberry](https://www.koha.cz/images/tohu_wiki/connecter_reader.JPG)
 
 ### Stacionární čtečka
