@@ -6,7 +6,7 @@ Doporučujeme zakoupit Raspberry v sadě. Dostanete tak nejen příznivou cenu, 
 * krabičku: můžete vynechat pokud kiosek bude uzavřená a vnitřní uspořádání umožní stabilní uchycení desky
 * pasivní chladič na procesor: opět není povinný, ale vřele jej doporučujeme
 
-Na videu je sada, kterou prodává například RPiShop.cz
+Sada, kterou používáme na níže uvedeném videu, prodává například RPiShop.cz
 ![sada](http://rpishop.cz/1904-thickbox_default/raspberry-pi-3-vyhodna-sada-rpi3-8gb-msd-karta-25a-zdroj-krabicka.jpg)
 
 Sestavení Raspberry je snadné. Zvládnete to za 3 minuty. Postup vám bude jasný, pokud shlédnete toto video:
