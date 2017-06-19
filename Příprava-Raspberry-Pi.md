@@ -1,8 +1,8 @@
 ## Montáž Raspberry Pi
 Sestavení Raspberry je snadné. Zvládnete to za 3 minuty.
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=O8pr924f53A
-" target="_blank"><img src="http://img.youtube.com/vi/O8pr924f53A/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="600" height="400" border="10" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=S4TF_ypnqWE
+" target="_blank"><img src="http://img.youtube.com/vi/S4TF_ypnqWE/0.jpg" 
+alt="Rozbalení a uvedení Rapsberry do provozu" width="600" height="400" border="10" /></a>
 
 ## Instalace operačního systému Raspian
 
