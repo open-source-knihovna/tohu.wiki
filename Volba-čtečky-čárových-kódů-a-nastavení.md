@@ -22,6 +22,6 @@ Nastavte čtečku tak, aby při načtení kódu vypsala číslenou hodnotu. Čas
 Zkontrolujte, že po načtení kódu vyšle čtečka enter. V textovém editoru to znamená, že každý načtený kód bude na samostatném řádku.
 
 ### Odeslání kontrolní číslice pro EAN-8 a EAN-13
-Ujistěte se o tom, v jakém formátu jsou v databázi knihovního systému uloženy čárové kódy. V některých případech se neukládají včetně kontrolních číslic, mají tedy 7 respektive 12 číslic. V tom případě nastavte četčku tak, aby kontrolní číslici neodesílala.
+Ujistěte se o tom, v jakém formátu jsou v databázi knihovního systému uloženy čárové kódy. V některých případech se neukládají včetně kontrolních číslic, mají tedy 7 respektive 12 číslic. V tom případě nastavte čtečku tak, aby kontrolní číslici neodesílala.
 ### Automatické čtení kódů
 Při použití čtečky v kiosku budete pravděpodobně chtít co nejvíce ušetřit uživatelům práci. Nemá smysl je zatěžovat tím, že budou muset pochopit obsluhu čtečky. Výhodnější bude přepnout ji do automatického řežimu, kdy neusále vysílá paprsek a čeká na kód. Jakmile se objeví v "jejím zorném poli", okažitě jej načte.
