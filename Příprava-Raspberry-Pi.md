@@ -60,7 +60,7 @@ Schéma zápisu události v cronu: MM HH DD OO WW. Nepoužité pozice nahraďte 
 |  WW|  	den v týdnu: 0=neděle, 1=pondělí|
 
 Raspberry Pi nemá vnitřní hodiny. Čas po zapnutí se načte z internetu. Pokud by zařízení k síti nebylo připojeno, je nutné zajistit zdroj času. Toto úmí množství rozšíření v ceně kolem 400 až 500 Kč.
-Rozšíření [Witty Pi2 ](http://www.uugear.com/product/wittypi2/)umí má nejen vlastní hodiny, ale umí spravovat zapinání a vypínání celého Raspberry. Pokud zvolíte tuto cestu nemusíte řešit automatické zapínání externě.
+Rozšíření [Witty Pi2 ](http://www.uugear.com/product/wittypi2/) má nejen vlastní hodiny, ale umí spravovat zapinání a vypínání celého Raspberry. Pokud zvolíte tuto cestu nemusíte řešit automatické zapínání externě.
 
 ### Automatické zapínání kiosku
 Nejjednodušším řešením je časové spínaná zásuvka. Tu naprogramujete tak, aby v určený čas zapnula hlavní napájení kiosku. Spustíte se tedy nejen Raspberry, ale i imonitor a případně i další potřebná zařízení. Pokud chcete šetřit elektrickou energii nastavte také čas, kdy se celý systém od napájení odpojí. Vždy by to mělo být až poté, co se Raspberry korektně vypne cronem.
