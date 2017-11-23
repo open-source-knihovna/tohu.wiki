@@ -29,4 +29,4 @@ Přišroubujte VESA držák.
 Příklad složitějšího VESA držáku s klouby. Tento je vhodný při montáž na zeď nebo nábytku.
 ![](https://www.koha.cz/images/tohu_wiki/vesa_wall2.JPG)
 
-Před zabudováním do nábytku nebo upevněním na zeď vyzkoušejte funkčnost. Monitor by měl zobrazovat a v desktopovém rozhraní by měla fungovat dotyková vrstva. Pokud máte monitor s reproduktozy, vyzkoušejte také funkci zvuku a nastavte vhodnou hlasitost.
+Před zabudováním do nábytku nebo upevněním na zeď vyzkoušejte funkčnost. Monitor by měl zobrazovat a v desktopovém rozhraní by měla fungovat dotyková vrstva. Pokud máte monitor s reproduktory, vyzkoušejte také funkčnost zvuku a nastavte vhodnou hlasitost.
