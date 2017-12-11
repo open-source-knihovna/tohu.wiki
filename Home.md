@@ -49,5 +49,5 @@ _v přípravě_
 * levný server postavený na Raspberry Pi 3 ([příprava HW a OS](https://github.com/open-source-knihovna/tohu/wiki/P%C5%99%C3%ADprava-Raspberry-Pi))
 * dotykový LCD monitor ([příprava](https://github.com/open-source-knihovna/tohu/wiki/Volba-a-p%C5%99%C3%ADprava-dotykov%C3%A9ho-LCD-monitoru))
 * čtečka čárových kódů ([volba vhodného typu a nastavení](https://github.com/open-source-knihovna/tohu/wiki/Volba-%C4%8Dte%C4%8Dky-%C4%8D%C3%A1rov%C3%BDch-k%C3%B3d%C5%AF-a-nastaven%C3%AD))
-* nábytek ([vzor](https://github.com/open-source-knihovna/tohu/wiki/Samobslu%C5%BEn%C3%BD-pult:-v%C3%BDrobn%C3%AD-dokumentace)
+* nábytek ([vzorová konstrukce](https://github.com/open-source-knihovna/tohu/wiki/Samobslu%C5%BEn%C3%BD-pult:-v%C3%BDrobn%C3%AD-dokumentace))
 * repase starších self-chceckových stanic (např. 3M)
