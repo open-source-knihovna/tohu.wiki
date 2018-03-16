@@ -25,7 +25,9 @@ Composer je nástroj pro správu závislostí PHP aplikací, více informací na
 
 `git clone https://github.com/open-source-knihovna/tohu.git`
 
-cd tohu
+`cd tohu`
+
+`./composer install`
 
 
 
