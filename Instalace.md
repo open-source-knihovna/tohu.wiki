@@ -27,7 +27,7 @@ Composer je nástroj pro správu závislostí PHP aplikací, více informací na
 
 `cd tohu`
 
-`./composer install`
+`./composer.phar install`
 
 
 
