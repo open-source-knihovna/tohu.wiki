@@ -39,7 +39,7 @@ Nainstalujte evdev
 Změňte ovladač
 `sudo nano /usr/share/X11/xorg.conf.d/40-libinput.conf`
 
-na řádce touchscreen drive změňte libinput na evdev
+na řádce touchscreen driver změňte `libinput` na `evdev`
 
 Vypadat to pak nějak takto:
 * Section "InputClass"
