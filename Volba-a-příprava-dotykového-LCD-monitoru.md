@@ -34,10 +34,10 @@ Před zabudováním do nábytku nebo upevněním na zeď vyzkoušejte funkčnost
 ### Řešení problému s dotykovou vrstvou u některých LCD Egalax a Raspberry
 
 Nainstalujte evdev
-sudo apt-get install xserver-xorg-input-evdev
+`sudo apt-get install xserver-xorg-input-evdev`
 
 Změňte ovladač
-sudo nano /usr/share/X11/xorg.conf.d/40-libinput.conf
+`sudo nano /usr/share/X11/xorg.conf.d/40-libinput.conf`
 
 na řádce touchscreen drive změňte libinput na evdev
 
