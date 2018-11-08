@@ -30,3 +30,23 @@ Příklad složitějšího VESA držáku s klouby. Tento je vhodný při montá�
 ![](https://www.koha.cz/images/tohu_wiki/vesa_wall2.JPG)
 
 Před zabudováním do nábytku nebo upevněním na zeď vyzkoušejte funkčnost. Monitor by měl zobrazovat a v desktopovém rozhraní by měla fungovat dotyková vrstva. Pokud máte monitor s reproduktory, vyzkoušejte také funkčnost zvuku a nastavte vhodnou hlasitost.
+
+### Řešení problému s dotykovou vrstvou u některých LCD Egalax a Raspberry
+
+Nainstalujte evdev
+sudo apt-get install xserver-xorg-input-evdev
+
+Změňte ovladač
+sudo nano /usr/share/X11/xorg.conf.d/40-libinput.conf
+
+na řádce touchscreen drive změňte libinput na evdev
+
+Vypadat to pak nějak takto:
+Section "InputClass"
+        Identifier "libinput tablet catchall"
+        MatchIsTablet "on"
+        MatchDevicePath "/dev/input/event*"
+        Driver "libinput" <---- TADY na "evdev"
+EndSection
+
+Více o tomto tématu na[Stackoverflow](https://stackoverflow.com/questions/48067023/egalax-touchscreen-raspberry-pi)
