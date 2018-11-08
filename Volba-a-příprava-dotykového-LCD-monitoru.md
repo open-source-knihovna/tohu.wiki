@@ -47,6 +47,6 @@ Vypadat to pak nějak takto:
 * MatchIsTablet "on"
 * MatchDevicePath "/dev/input/event*"
 * Driver "libinput" <---- TADY na "evdev"
-* EndSection`
+* EndSection
 
 Více o tomto tématu na [Stackoverflow](https://stackoverflow.com/questions/48067023/egalax-touchscreen-raspberry-pi)
