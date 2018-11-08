@@ -42,11 +42,11 @@ sudo nano /usr/share/X11/xorg.conf.d/40-libinput.conf
 na řádce touchscreen drive změňte libinput na evdev
 
 Vypadat to pak nějak takto:
-Section "InputClass"
-        Identifier "libinput tablet catchall"
-        MatchIsTablet "on"
-        MatchDevicePath "/dev/input/event*"
-        Driver "libinput" <---- TADY na "evdev"
-EndSection
+`Section "InputClass"`
+        `Identifier "libinput tablet catchall"`
+        `MatchIsTablet "on"`
+        `MatchDevicePath "/dev/input/event*"`
+        `Driver "libinput" <---- TADY na "evdev"`
+`EndSection`
 
-Více o tomto tématu na[Stackoverflow](https://stackoverflow.com/questions/48067023/egalax-touchscreen-raspberry-pi)
+Více o tomto tématu na [Stackoverflow](https://stackoverflow.com/questions/48067023/egalax-touchscreen-raspberry-pi)
