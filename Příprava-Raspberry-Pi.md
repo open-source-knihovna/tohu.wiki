@@ -63,9 +63,9 @@ Raspberry Pi nemá vnitřní hodiny. Čas po zapnutí se načte z internetu. Pok
 Rozšíření [Witty Pi2 ](http://www.uugear.com/product/wittypi2/) má nejen vlastní hodiny, ale umí spravovat zapinání a vypínání celého Raspberry. Pokud zvolíte tuto cestu nemusíte řešit automatické zapínání externě.
 
 ### Automatické zapínání kiosku
-Nejjednodušším řešením je časové spínaná zásuvka. Tu naprogramujete tak, aby v určený čas zapnula hlavní napájení kiosku. Spustíte se tedy nejen Raspberry, ale i imonitor a případně i další potřebná zařízení. Pokud chcete šetřit elektrickou energii nastavte také čas, kdy se celý systém od napájení odpojí. Vždy by to mělo být až poté, co se Raspberry korektně vypne cronem.
+Nejjednodušším řešením je časové spínaná zásuvka. Tu naprogramujete tak, aby v určený čas zapnula hlavní napájení kiosku. Spustíte se tedy nejen Raspberry, ale i monitor a případně i další potřebná zařízení. Pokud chcete šetřit elektrickou energii nastavte také čas, kdy se celý systém od napájení odpojí. Vždy by to mělo být až poté, co se Raspberry korektně vypne cronem.
 
 ![programovatelná zásuvka](https://www.koha.cz/images/tohu_wiki/timed_power.JPG)
 
 ## Instalace Tohu
-`Připravujeme`
+Instalace Tohu je popsána zde: https://github.com/open-source-knihovna/tohu/wiki/Instalace
