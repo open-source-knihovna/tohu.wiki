@@ -6,7 +6,7 @@ Je popsána instalace pro systému založené na Debianu - Debian, Ubuntu, Raspb
 `sudo apt-get install git`
 
 ### Instalace PHP
-Tohu vyžaduje verzi PHP alespoň 7.0
+Tohu vyžaduje verzi PHP alespoň 7.4
 
 `sudo apt-get install php`
 
